@@ -1,5 +1,5 @@
 const DATA_INGLES = {
-  "actualizado": "28/11/2026 18:54",
+  "actualizado": "29/11/2026 06:46",
   "meta_actualizado": "27/11/2026 17:49",
   "meta_ok": false,
   "mes": "Noviembre 2026",
