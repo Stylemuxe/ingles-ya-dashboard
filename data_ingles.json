@@ -1,5 +1,5 @@
 {
-  "actualizado": "28/11/2026 10:28",
+  "actualizado": "28/11/2026 18:54",
   "meta_actualizado": "27/11/2026 17:49",
   "meta_ok": false,
   "mes": "Noviembre 2026",
@@ -8,9 +8,9 @@
     "leads_meta": 665,
     "gasto": 36614.83,
     "cpl": 55.06,
-    "citas": 70,
-    "visitas": 23,
-    "inscritos": 23,
+    "citas": 74,
+    "visitas": 25,
+    "inscritos": 25,
     "citas_agendadas": 0,
     "asistieron": 0,
     "no_asistieron": 0,
@@ -19,12 +19,12 @@
     "tasa_asistencia_con_dato": 0.0,
     "conv_asistio_inscrito": 0.0,
     "ingresos": 37654.0,
-    "ticket_promedio": 1637.13
+    "ticket_promedio": 1506.16
   },
   "financiero": {
     "ingresos": 37654.0,
     "utilidad": -12209.0,
-    "ticket_promedio": 1637.13,
+    "ticket_promedio": 1506.16,
     "gastos": {
       "meta_ads": 32163.0,
       "fabian": 6000.0,
@@ -1346,12 +1346,12 @@
   },
   "sucursales": {
     "LINDAVISTA": {
-      "leads": 210,
-      "llamadas": 151,
-      "no_contesta": 63,
-      "citas": 28,
-      "visitas": 5,
-      "inscritos": 5,
+      "leads": 223,
+      "llamadas": 156,
+      "no_contesta": 71,
+      "citas": 31,
+      "visitas": 6,
+      "inscritos": 6,
       "citas_agendadas": 0,
       "asistieron": 0,
       "no_asistieron": 0,
@@ -1361,9 +1361,9 @@
       "conv_asistio_inscrito": 0.0
     },
     "IZTACALCO": {
-      "leads": 183,
-      "llamadas": 123,
-      "no_contesta": 64,
+      "leads": 194,
+      "llamadas": 129,
+      "no_contesta": 69,
       "citas": 14,
       "visitas": 2,
       "inscritos": 1,
@@ -1376,12 +1376,12 @@
       "conv_asistio_inscrito": 0.0
     },
     "ERMITA": {
-      "leads": 183,
-      "llamadas": 136,
-      "no_contesta": 52,
-      "citas": 28,
-      "visitas": 16,
-      "inscritos": 17,
+      "leads": 195,
+      "llamadas": 141,
+      "no_contesta": 59,
+      "citas": 29,
+      "visitas": 17,
+      "inscritos": 18,
       "citas_agendadas": 0,
       "asistieron": 0,
       "no_asistieron": 0,
@@ -1998,22 +1998,22 @@
     },
     "2026-11-27": {
       "LINDAVISTA": {
-        "leads": 7,
-        "llamadas": 3,
-        "citas": 0,
+        "leads": 10,
+        "llamadas": 5,
+        "citas": 2,
         "visitas": 0,
         "inscritos": 0
       },
       "IZTACALCO": {
-        "leads": 4,
-        "llamadas": 2,
+        "leads": 7,
+        "llamadas": 5,
         "citas": 0,
         "visitas": 0,
         "inscritos": 0
       },
       "ERMITA": {
-        "leads": 8,
-        "llamadas": 4,
+        "leads": 10,
+        "llamadas": 5,
         "citas": 3,
         "visitas": 3,
         "inscritos": 3
@@ -2021,25 +2021,25 @@
     },
     "2026-11-28": {
       "LINDAVISTA": {
-        "leads": 0,
-        "llamadas": 0,
-        "citas": 0,
-        "visitas": 0,
-        "inscritos": 0
+        "leads": 10,
+        "llamadas": 3,
+        "citas": 1,
+        "visitas": 1,
+        "inscritos": 1
       },
       "IZTACALCO": {
-        "leads": 0,
-        "llamadas": 0,
+        "leads": 8,
+        "llamadas": 3,
         "citas": 0,
         "visitas": 0,
         "inscritos": 0
       },
       "ERMITA": {
-        "leads": 0,
-        "llamadas": 0,
-        "citas": 0,
-        "visitas": 0,
-        "inscritos": 0
+        "leads": 10,
+        "llamadas": 4,
+        "citas": 1,
+        "visitas": 1,
+        "inscritos": 1
       }
     },
     "2026-11-29": {
