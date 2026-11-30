@@ -1,5 +1,5 @@
 {
-  "actualizado": "29/11/2026 23:01",
+  "actualizado": "30/11/2026 14:37",
   "meta_actualizado": "27/11/2026 17:49",
   "meta_ok": false,
   "mes": "Noviembre 2026",
@@ -18,18 +18,18 @@
     "tasa_asistencia": 0.0,
     "tasa_asistencia_con_dato": 0.0,
     "conv_asistio_inscrito": 0.0,
-    "ingresos": 37654.0,
-    "ticket_promedio": 1506.16
+    "ingresos": 48185.0,
+    "ticket_promedio": 1927.4
   },
   "financiero": {
-    "ingresos": 37654.0,
-    "utilidad": -12209.0,
-    "ticket_promedio": 1506.16,
+    "ingresos": 48185.0,
+    "utilidad": -6130.0,
+    "ticket_promedio": 1927.4,
     "gastos": {
-      "meta_ads": 32163.0,
+      "meta_ads": 36615.0,
       "fabian": 6000.0,
       "yolanda": 11700.0,
-      "total": 49863.0
+      "total": 54315.0
     }
   },
   "campanas": [
