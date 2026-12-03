@@ -1,5 +1,5 @@
 {
-  "actualizado": "02/12/2026 07:21",
+  "actualizado": "03/12/2026 11:38",
   "meta_actualizado": "01/12/2026 06:57",
   "meta_ok": false,
   "mes": "Diciembre 2026",
@@ -8,7 +8,7 @@
     "leads_meta": 0,
     "gasto": 0,
     "cpl": 0,
-    "citas": 2,
+    "citas": 6,
     "visitas": 1,
     "inscritos": 0,
     "citas_agendadas": 0,
@@ -38,10 +38,10 @@
   "diario_meta": {},
   "sucursales": {
     "LINDAVISTA": {
-      "leads": 5,
-      "llamadas": 4,
-      "no_contesta": 1,
-      "citas": 1,
+      "leads": 17,
+      "llamadas": 14,
+      "no_contesta": 3,
+      "citas": 3,
       "visitas": 1,
       "inscritos": 0,
       "citas_agendadas": 0,
@@ -53,10 +53,10 @@
       "conv_asistio_inscrito": 0.0
     },
     "IZTACALCO": {
-      "leads": 4,
-      "llamadas": 2,
-      "no_contesta": 2,
-      "citas": 0,
+      "leads": 14,
+      "llamadas": 10,
+      "no_contesta": 4,
+      "citas": 1,
       "visitas": 0,
       "inscritos": 0,
       "citas_agendadas": 0,
@@ -68,10 +68,10 @@
       "conv_asistio_inscrito": 0.0
     },
     "ERMITA": {
-      "leads": 5,
-      "llamadas": 3,
-      "no_contesta": 2,
-      "citas": 1,
+      "leads": 16,
+      "llamadas": 11,
+      "no_contesta": 5,
+      "citas": 2,
       "visitas": 0,
       "inscritos": 0,
       "citas_agendadas": 0,
