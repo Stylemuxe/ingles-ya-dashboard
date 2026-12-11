@@ -1,16 +1,16 @@
 {
-  "actualizado": "11/12/2026 03:54",
-  "meta_actualizado": "11/12/2026 03:54",
+  "actualizado": "11/12/2026 09:34",
+  "meta_actualizado": "11/12/2026 09:34",
   "meta_ok": true,
   "mes": "Diciembre 2026",
   "mes_id": "2026-12",
   "kpis": {
-    "leads_meta": 291,
-    "gasto": 15838.16,
-    "cpl": 54.43,
-    "citas": 40,
-    "visitas": 2,
-    "inscritos": 1,
+    "leads_meta": 297,
+    "gasto": 16111.54,
+    "cpl": 54.25,
+    "citas": 45,
+    "visitas": 4,
+    "inscritos": 3,
     "citas_agendadas": 0,
     "asistieron": 0,
     "no_asistieron": 0,
@@ -23,13 +23,13 @@
   },
   "financiero": {
     "ingresos": 0.0,
-    "utilidad": -15838.16,
+    "utilidad": -16111.54,
     "ticket_promedio": 0.0,
     "gastos": {
-      "meta_ads": 15838.16,
+      "meta_ads": 16111.54,
       "fabian": 0.0,
       "yolanda": 0.0,
-      "total": 15838.16
+      "total": 16111.54
     }
   },
   "campanas": [
@@ -39,11 +39,11 @@
       "status": "ACTIVE",
       "effective_status": "ACTIVE",
       "presupuesto_dia": 0.0,
-      "gasto": 1262.56,
-      "impresiones": 7314,
-      "alcance": 5028,
+      "gasto": 1271.33,
+      "impresiones": 7383,
+      "alcance": 5050,
       "leads": 16,
-      "cpl": 78.91
+      "cpl": 79.46
     },
     {
       "id": "52540651618162",
@@ -51,9 +51,9 @@
       "status": "ACTIVE",
       "effective_status": "ACTIVE",
       "presupuesto_dia": 0.0,
-      "gasto": 515.46,
-      "impresiones": 11721,
-      "alcance": 4627,
+      "gasto": 517.96,
+      "impresiones": 11778,
+      "alcance": 4652,
       "leads": 0,
       "cpl": 0
     },
@@ -63,11 +63,11 @@
       "status": "ACTIVE",
       "effective_status": "ACTIVE",
       "presupuesto_dia": 0.0,
-      "gasto": 911.56,
-      "impresiones": 6271,
-      "alcance": 4562,
+      "gasto": 926.48,
+      "impresiones": 6352,
+      "alcance": 4621,
       "leads": 14,
-      "cpl": 65.11
+      "cpl": 66.18
     },
     {
       "id": "52540651597362",
@@ -99,11 +99,11 @@
       "status": "ACTIVE",
       "effective_status": "ACTIVE",
       "presupuesto_dia": 1297.28,
-      "gasto": 13148.58,
-      "impresiones": 175659,
-      "alcance": 105139,
-      "leads": 261,
-      "cpl": 50.38
+      "gasto": 13392.3,
+      "impresiones": 178050,
+      "alcance": 105445,
+      "leads": 267,
+      "cpl": 50.16
     },
     {
       "id": "52515312914962",
@@ -269,9 +269,9 @@
       "effective_status": "ACTIVE",
       "campaign_id": "52541575028562",
       "presupuesto_dia": 75.0,
-      "gasto": 674.49,
+      "gasto": 683.45,
       "leads": 11,
-      "cpl": 61.32
+      "cpl": 62.13
     },
     {
       "nombre": "[12-11-2026] [Videos de venta] [Mensajes WhatsApp] [CDMX 3 sedes] [7 días atribución]",
@@ -279,9 +279,9 @@
       "effective_status": "ACTIVE",
       "campaign_id": "52522031966962",
       "presupuesto_dia": 0.0,
-      "gasto": 12813.45,
-      "leads": 255,
-      "cpl": 50.25
+      "gasto": 13058.31,
+      "leads": 261,
+      "cpl": 50.03
     },
     {
       "nombre": "[06-11-2026] [Segunda vida · ganadores históricos] [Mensajes WhatsApp] [CDMX 3 sedes] [7 días atribución]",
@@ -309,7 +309,7 @@
       "effective_status": "ACTIVE",
       "campaign_id": "52540651618162",
       "presupuesto_dia": 51.2,
-      "gasto": 515.46,
+      "gasto": 518.01,
       "leads": 0,
       "cpl": 0
     },
@@ -319,9 +319,9 @@
       "effective_status": "ACTIVE",
       "campaign_id": "52540651607562",
       "presupuesto_dia": 81.46,
-      "gasto": 911.56,
+      "gasto": 926.48,
       "leads": 14,
-      "cpl": 65.11
+      "cpl": 66.18
     },
     {
       "nombre": "[29-10-2026] [Interacción con la Publicación] [Abierto Ubicaciones] [CDMX 3 sedes] [7 días atribución]",
@@ -379,9 +379,9 @@
       "effective_status": "ACTIVE",
       "campaign_id": "52522031966962",
       "presupuesto_dia": 0.0,
-      "gasto": 335.13,
+      "gasto": 337.22,
       "leads": 6,
-      "cpl": 55.85
+      "cpl": 56.2
     },
     {
       "nombre": "Publicación: \"¿Saber gramática no te da fluidez? 🥶 Recuerda:...\"",
@@ -522,11 +522,11 @@
       "conjunto": "[12-11-2026] [Videos de venta] [Mensajes WhatsApp] [CDMX 3 sedes] [7 días atribución]",
       "estado": "ACTIVE",
       "miniatura": "miniaturas/52544119247162.jpg",
-      "gasto": 12767.82,
-      "leads": 254,
-      "cpl": 50.27,
-      "ctr": 0.98,
-      "impresiones": 173211
+      "gasto": 13012.56,
+      "leads": 260,
+      "cpl": 50.05,
+      "ctr": 0.99,
+      "impresiones": 175611
     },
     {
       "id": "52541359983762",
@@ -535,11 +535,11 @@
       "conjunto": "[03-11-2026] [Objeciones y testimonios] [Mensajes WhatsApp] [Público Personalizado] [CDMX 3 sedes] [7 días atribución]",
       "estado": "ACTIVE",
       "miniatura": "miniaturas/52541359983762.jpg",
-      "gasto": 687.35,
+      "gasto": 701.1,
       "leads": 12,
-      "cpl": 57.28,
+      "cpl": 58.43,
       "ctr": 2.62,
-      "impresiones": 4769
+      "impresiones": 4843
     },
     {
       "id": "52548426298762",
@@ -548,11 +548,11 @@
       "conjunto": "[02-12-2026] [Fase 3 Rescate] [Mensajes WhatsApp] [CDMX 3 sedes] [7 días atribución]",
       "estado": "ACTIVE",
       "miniatura": "miniaturas/52548426298762.jpg",
-      "gasto": 401.55,
+      "gasto": 405.01,
       "leads": 8,
-      "cpl": 50.19,
-      "ctr": 2.78,
-      "impresiones": 1653
+      "cpl": 50.63,
+      "ctr": 2.85,
+      "impresiones": 1682
     },
     {
       "id": "52533464338562",
@@ -561,11 +561,11 @@
       "conjunto": "[04-08-2026] [General 3 sedes] [Mensajes WhatsApp] [CDMX 3 sedes] [7 días atribución]",
       "estado": "ACTIVE",
       "miniatura": "miniaturas/52533464338562.jpg",
-      "gasto": 306.17,
+      "gasto": 308.26,
       "leads": 6,
-      "cpl": 51.03,
-      "ctr": 1.55,
-      "impresiones": 1930
+      "cpl": 51.38,
+      "ctr": 1.59,
+      "impresiones": 1950
     },
     {
       "id": "52545855450762",
@@ -587,11 +587,11 @@
       "conjunto": "[02-12-2026] [Fase 3 Rescate] [Mensajes WhatsApp] [CDMX 3 sedes] [7 días atribución]",
       "estado": "ACTIVE",
       "miniatura": "miniaturas/52548426303362.jpg",
-      "gasto": 130.11,
+      "gasto": 134.31,
       "leads": 3,
-      "cpl": 43.37,
-      "ctr": 3.17,
-      "impresiones": 726
+      "cpl": 44.77,
+      "ctr": 3.03,
+      "impresiones": 758
     },
     {
       "id": "52544119237762",
@@ -600,11 +600,11 @@
       "conjunto": "[12-11-2026] [Videos de venta] [Mensajes WhatsApp] [CDMX 3 sedes] [7 días atribución]",
       "estado": "ACTIVE",
       "miniatura": "miniaturas/52544119237762.jpg",
-      "gasto": 32.19,
+      "gasto": 32.3,
       "leads": 1,
-      "cpl": 32.19,
-      "ctr": 2.96,
-      "impresiones": 203
+      "cpl": 32.3,
+      "ctr": 2.93,
+      "impresiones": 205
     },
     {
       "id": "52541359985962",
@@ -678,11 +678,11 @@
       "conjunto": "[12-11-2026] [Videos de venta] [Mensajes WhatsApp] [CDMX 3 sedes] [7 días atribución]",
       "estado": "ACTIVE",
       "miniatura": "miniaturas/52544119232162.jpg",
-      "gasto": 4.33,
+      "gasto": 4.34,
       "leads": 0,
       "cpl": 0,
-      "ctr": 2.13,
-      "impresiones": 47
+      "ctr": 2.08,
+      "impresiones": 48
     },
     {
       "id": "52541360027562",
@@ -756,11 +756,11 @@
       "conjunto": "[03-11-2026] [Objeciones y testimonios] [Mensajes WhatsApp] [Público Personalizado] [CDMX 3 sedes] [7 días atribución]",
       "estado": "ACTIVE",
       "miniatura": "miniaturas/52541360003362.jpg",
-      "gasto": 23.15,
+      "gasto": 23.42,
       "leads": 0,
       "cpl": 0,
       "ctr": 0.0,
-      "impresiones": 139
+      "impresiones": 140
     },
     {
       "id": "52522031970162",
@@ -782,11 +782,11 @@
       "conjunto": "[03-11-2026] [Objeciones y testimonios] [Mensajes WhatsApp] [Público Personalizado] [CDMX 3 sedes] [7 días atribución]",
       "estado": "ACTIVE",
       "miniatura": "miniaturas/52541360006962.jpg",
-      "gasto": 31.21,
+      "gasto": 32.11,
       "leads": 0,
       "cpl": 0,
-      "ctr": 0.97,
-      "impresiones": 309
+      "ctr": 0.95,
+      "impresiones": 315
     },
     {
       "id": "52545855443562",
@@ -834,11 +834,11 @@
       "conjunto": "[02-12-2026] [Fase 3 Rescate] [Mensajes WhatsApp] [CDMX 3 sedes] [7 días atribución]",
       "estado": "ACTIVE",
       "miniatura": "miniaturas/52548426299762.jpg",
-      "gasto": 81.8,
+      "gasto": 83.1,
       "leads": 0,
       "cpl": 0,
-      "ctr": 0.69,
-      "impresiones": 582
+      "ctr": 0.68,
+      "impresiones": 592
     },
     {
       "id": "52541575084962",
@@ -860,11 +860,11 @@
       "conjunto": "[03-11-2026] [Reproducciones de video Thruplay] [Abierto Ubicaciones] [CDMX 3 sedes] [7 días atribución]",
       "estado": "ACTIVE",
       "miniatura": "miniaturas/52541360024362.jpg",
-      "gasto": 159.76,
+      "gasto": 162.31,
       "leads": 0,
       "cpl": 0,
       "ctr": 0.03,
-      "impresiones": 3388
+      "impresiones": 3446
     },
     {
       "id": "52541360060362",
@@ -915,15 +915,15 @@
     },
     "2026-12-09": {
       "leads": 25,
-      "gasto": 1512.47
+      "gasto": 1512.5
     },
     "2026-12-10": {
       "leads": 30,
-      "gasto": 1315.76
+      "gasto": 1318.19
     },
     "2026-12-11": {
-      "leads": 1,
-      "gasto": 12.25
+      "leads": 7,
+      "gasto": 283.17
     }
   },
   "sucursales": {
@@ -931,7 +931,7 @@
       "leads": 99,
       "llamadas": 84,
       "no_contesta": 15,
-      "citas": 12,
+      "citas": 16,
       "visitas": 1,
       "inscritos": 0,
       "citas_agendadas": 0,
@@ -945,8 +945,8 @@
     "IZTACALCO": {
       "leads": 85,
       "llamadas": 63,
-      "no_contesta": 21,
-      "citas": 9,
+      "no_contesta": 22,
+      "citas": 6,
       "visitas": 0,
       "inscritos": 0,
       "citas_agendadas": 0,
@@ -960,10 +960,10 @@
     "ERMITA": {
       "leads": 97,
       "llamadas": 73,
-      "no_contesta": 27,
-      "citas": 19,
-      "visitas": 1,
-      "inscritos": 1,
+      "no_contesta": 24,
+      "citas": 23,
+      "visitas": 3,
+      "inscritos": 3,
       "citas_agendadas": 0,
       "asistieron": 0,
       "no_asistieron": 0,
@@ -979,6 +979,698 @@
     "ERMITA": 215
   },
   "meta_inscritos_mkt": 45,
-  "diario_suc": {},
+  "diario_suc": {
+    "2026-12-01": {
+      "LINDAVISTA": {
+        "leads": 10,
+        "llamadas": 8,
+        "citas": 1,
+        "visitas": 0,
+        "inscritos": 0
+      },
+      "IZTACALCO": {
+        "leads": 8,
+        "llamadas": 6,
+        "citas": 0,
+        "visitas": 0,
+        "inscritos": 0
+      },
+      "ERMITA": {
+        "leads": 10,
+        "llamadas": 5,
+        "citas": 1,
+        "visitas": 0,
+        "inscritos": 0
+      }
+    },
+    "2026-12-02": {
+      "LINDAVISTA": {
+        "leads": 10,
+        "llamadas": 9,
+        "citas": 2,
+        "visitas": 0,
+        "inscritos": 0
+      },
+      "IZTACALCO": {
+        "leads": 10,
+        "llamadas": 7,
+        "citas": 1,
+        "visitas": 0,
+        "inscritos": 0
+      },
+      "ERMITA": {
+        "leads": 10,
+        "llamadas": 9,
+        "citas": 2,
+        "visitas": 0,
+        "inscritos": 0
+      }
+    },
+    "2026-12-03": {
+      "LINDAVISTA": {
+        "leads": 15,
+        "llamadas": 13,
+        "citas": 2,
+        "visitas": 0,
+        "inscritos": 0
+      },
+      "IZTACALCO": {
+        "leads": 10,
+        "llamadas": 7,
+        "citas": 2,
+        "visitas": 0,
+        "inscritos": 0
+      },
+      "ERMITA": {
+        "leads": 15,
+        "llamadas": 12,
+        "citas": 3,
+        "visitas": 0,
+        "inscritos": 0
+      }
+    },
+    "2026-12-04": {
+      "LINDAVISTA": {
+        "leads": 7,
+        "llamadas": 6,
+        "citas": 1,
+        "visitas": 0,
+        "inscritos": 0
+      },
+      "IZTACALCO": {
+        "leads": 5,
+        "llamadas": 4,
+        "citas": 0,
+        "visitas": 0,
+        "inscritos": 0
+      },
+      "ERMITA": {
+        "leads": 6,
+        "llamadas": 3,
+        "citas": 2,
+        "visitas": 0,
+        "inscritos": 0
+      }
+    },
+    "2026-12-05": {
+      "LINDAVISTA": {
+        "leads": 10,
+        "llamadas": 7,
+        "citas": 2,
+        "visitas": 0,
+        "inscritos": 0
+      },
+      "IZTACALCO": {
+        "leads": 8,
+        "llamadas": 7,
+        "citas": 1,
+        "visitas": 0,
+        "inscritos": 0
+      },
+      "ERMITA": {
+        "leads": 10,
+        "llamadas": 7,
+        "citas": 2,
+        "visitas": 0,
+        "inscritos": 0
+      }
+    },
+    "2026-12-06": {
+      "LINDAVISTA": {
+        "leads": 7,
+        "llamadas": 5,
+        "citas": 2,
+        "visitas": 0,
+        "inscritos": 0
+      },
+      "IZTACALCO": {
+        "leads": 7,
+        "llamadas": 4,
+        "citas": 1,
+        "visitas": 0,
+        "inscritos": 0
+      },
+      "ERMITA": {
+        "leads": 7,
+        "llamadas": 5,
+        "citas": 1,
+        "visitas": 0,
+        "inscritos": 0
+      }
+    },
+    "2026-12-07": {
+      "LINDAVISTA": {
+        "leads": 13,
+        "llamadas": 11,
+        "citas": 1,
+        "visitas": 0,
+        "inscritos": 0
+      },
+      "IZTACALCO": {
+        "leads": 13,
+        "llamadas": 7,
+        "citas": 0,
+        "visitas": 0,
+        "inscritos": 0
+      },
+      "ERMITA": {
+        "leads": 15,
+        "llamadas": 11,
+        "citas": 2,
+        "visitas": 1,
+        "inscritos": 1
+      }
+    },
+    "2026-12-08": {
+      "LINDAVISTA": {
+        "leads": 10,
+        "llamadas": 10,
+        "citas": 1,
+        "visitas": 1,
+        "inscritos": 0
+      },
+      "IZTACALCO": {
+        "leads": 10,
+        "llamadas": 10,
+        "citas": 0,
+        "visitas": 0,
+        "inscritos": 0
+      },
+      "ERMITA": {
+        "leads": 9,
+        "llamadas": 6,
+        "citas": 5,
+        "visitas": 0,
+        "inscritos": 0
+      }
+    },
+    "2026-12-09": {
+      "LINDAVISTA": {
+        "leads": 10,
+        "llamadas": 10,
+        "citas": 3,
+        "visitas": 0,
+        "inscritos": 0
+      },
+      "IZTACALCO": {
+        "leads": 9,
+        "llamadas": 6,
+        "citas": 1,
+        "visitas": 0,
+        "inscritos": 0
+      },
+      "ERMITA": {
+        "leads": 10,
+        "llamadas": 10,
+        "citas": 3,
+        "visitas": 1,
+        "inscritos": 1
+      }
+    },
+    "2026-12-10": {
+      "LINDAVISTA": {
+        "leads": 7,
+        "llamadas": 5,
+        "citas": 1,
+        "visitas": 0,
+        "inscritos": 0
+      },
+      "IZTACALCO": {
+        "leads": 5,
+        "llamadas": 5,
+        "citas": 0,
+        "visitas": 0,
+        "inscritos": 0
+      },
+      "ERMITA": {
+        "leads": 5,
+        "llamadas": 5,
+        "citas": 2,
+        "visitas": 1,
+        "inscritos": 1
+      }
+    },
+    "2026-12-11": {
+      "LINDAVISTA": {
+        "leads": 0,
+        "llamadas": 0,
+        "citas": 0,
+        "visitas": 0,
+        "inscritos": 0
+      },
+      "IZTACALCO": {
+        "leads": 0,
+        "llamadas": 0,
+        "citas": 0,
+        "visitas": 0,
+        "inscritos": 0
+      },
+      "ERMITA": {
+        "leads": 0,
+        "llamadas": 0,
+        "citas": 0,
+        "visitas": 0,
+        "inscritos": 0
+      }
+    },
+    "2026-12-12": {
+      "LINDAVISTA": {
+        "leads": 0,
+        "llamadas": 0,
+        "citas": 0,
+        "visitas": 0,
+        "inscritos": 0
+      },
+      "IZTACALCO": {
+        "leads": 0,
+        "llamadas": 0,
+        "citas": 0,
+        "visitas": 0,
+        "inscritos": 0
+      },
+      "ERMITA": {
+        "leads": 0,
+        "llamadas": 0,
+        "citas": 0,
+        "visitas": 0,
+        "inscritos": 0
+      }
+    },
+    "2026-12-13": {
+      "LINDAVISTA": {
+        "leads": 0,
+        "llamadas": 0,
+        "citas": 0,
+        "visitas": 0,
+        "inscritos": 0
+      },
+      "IZTACALCO": {
+        "leads": 0,
+        "llamadas": 0,
+        "citas": 0,
+        "visitas": 0,
+        "inscritos": 0
+      },
+      "ERMITA": {
+        "leads": 0,
+        "llamadas": 0,
+        "citas": 0,
+        "visitas": 0,
+        "inscritos": 0
+      }
+    },
+    "2026-12-14": {
+      "LINDAVISTA": {
+        "leads": 0,
+        "llamadas": 0,
+        "citas": 0,
+        "visitas": 0,
+        "inscritos": 0
+      },
+      "IZTACALCO": {
+        "leads": 0,
+        "llamadas": 0,
+        "citas": 0,
+        "visitas": 0,
+        "inscritos": 0
+      },
+      "ERMITA": {
+        "leads": 0,
+        "llamadas": 0,
+        "citas": 0,
+        "visitas": 0,
+        "inscritos": 0
+      }
+    },
+    "2026-12-15": {
+      "LINDAVISTA": {
+        "leads": 0,
+        "llamadas": 0,
+        "citas": 0,
+        "visitas": 0,
+        "inscritos": 0
+      },
+      "IZTACALCO": {
+        "leads": 0,
+        "llamadas": 0,
+        "citas": 0,
+        "visitas": 0,
+        "inscritos": 0
+      },
+      "ERMITA": {
+        "leads": 0,
+        "llamadas": 0,
+        "citas": 0,
+        "visitas": 0,
+        "inscritos": 0
+      }
+    },
+    "2026-12-16": {
+      "LINDAVISTA": {
+        "leads": 0,
+        "llamadas": 0,
+        "citas": 0,
+        "visitas": 0,
+        "inscritos": 0
+      },
+      "IZTACALCO": {
+        "leads": 0,
+        "llamadas": 0,
+        "citas": 0,
+        "visitas": 0,
+        "inscritos": 0
+      },
+      "ERMITA": {
+        "leads": 0,
+        "llamadas": 0,
+        "citas": 0,
+        "visitas": 0,
+        "inscritos": 0
+      }
+    },
+    "2026-12-17": {
+      "LINDAVISTA": {
+        "leads": 0,
+        "llamadas": 0,
+        "citas": 0,
+        "visitas": 0,
+        "inscritos": 0
+      },
+      "IZTACALCO": {
+        "leads": 0,
+        "llamadas": 0,
+        "citas": 0,
+        "visitas": 0,
+        "inscritos": 0
+      },
+      "ERMITA": {
+        "leads": 0,
+        "llamadas": 0,
+        "citas": 0,
+        "visitas": 0,
+        "inscritos": 0
+      }
+    },
+    "2026-12-18": {
+      "LINDAVISTA": {
+        "leads": 0,
+        "llamadas": 0,
+        "citas": 0,
+        "visitas": 0,
+        "inscritos": 0
+      },
+      "IZTACALCO": {
+        "leads": 0,
+        "llamadas": 0,
+        "citas": 0,
+        "visitas": 0,
+        "inscritos": 0
+      },
+      "ERMITA": {
+        "leads": 0,
+        "llamadas": 0,
+        "citas": 0,
+        "visitas": 0,
+        "inscritos": 0
+      }
+    },
+    "2026-12-19": {
+      "LINDAVISTA": {
+        "leads": 0,
+        "llamadas": 0,
+        "citas": 0,
+        "visitas": 0,
+        "inscritos": 0
+      },
+      "IZTACALCO": {
+        "leads": 0,
+        "llamadas": 0,
+        "citas": 0,
+        "visitas": 0,
+        "inscritos": 0
+      },
+      "ERMITA": {
+        "leads": 0,
+        "llamadas": 0,
+        "citas": 0,
+        "visitas": 0,
+        "inscritos": 0
+      }
+    },
+    "2026-12-20": {
+      "LINDAVISTA": {
+        "leads": 0,
+        "llamadas": 0,
+        "citas": 0,
+        "visitas": 0,
+        "inscritos": 0
+      },
+      "IZTACALCO": {
+        "leads": 0,
+        "llamadas": 0,
+        "citas": 0,
+        "visitas": 0,
+        "inscritos": 0
+      },
+      "ERMITA": {
+        "leads": 0,
+        "llamadas": 0,
+        "citas": 0,
+        "visitas": 0,
+        "inscritos": 0
+      }
+    },
+    "2026-12-21": {
+      "LINDAVISTA": {
+        "leads": 0,
+        "llamadas": 0,
+        "citas": 0,
+        "visitas": 0,
+        "inscritos": 0
+      },
+      "IZTACALCO": {
+        "leads": 0,
+        "llamadas": 0,
+        "citas": 0,
+        "visitas": 0,
+        "inscritos": 0
+      },
+      "ERMITA": {
+        "leads": 0,
+        "llamadas": 0,
+        "citas": 0,
+        "visitas": 0,
+        "inscritos": 0
+      }
+    },
+    "2026-12-22": {
+      "LINDAVISTA": {
+        "leads": 0,
+        "llamadas": 0,
+        "citas": 0,
+        "visitas": 0,
+        "inscritos": 0
+      },
+      "IZTACALCO": {
+        "leads": 0,
+        "llamadas": 0,
+        "citas": 0,
+        "visitas": 0,
+        "inscritos": 0
+      },
+      "ERMITA": {
+        "leads": 0,
+        "llamadas": 0,
+        "citas": 0,
+        "visitas": 0,
+        "inscritos": 0
+      }
+    },
+    "2026-12-23": {
+      "LINDAVISTA": {
+        "leads": 0,
+        "llamadas": 0,
+        "citas": 0,
+        "visitas": 0,
+        "inscritos": 0
+      },
+      "IZTACALCO": {
+        "leads": 0,
+        "llamadas": 0,
+        "citas": 0,
+        "visitas": 0,
+        "inscritos": 0
+      },
+      "ERMITA": {
+        "leads": 0,
+        "llamadas": 0,
+        "citas": 0,
+        "visitas": 0,
+        "inscritos": 0
+      }
+    },
+    "2026-12-24": {
+      "LINDAVISTA": {
+        "leads": 0,
+        "llamadas": 0,
+        "citas": 0,
+        "visitas": 0,
+        "inscritos": 0
+      },
+      "IZTACALCO": {
+        "leads": 0,
+        "llamadas": 0,
+        "citas": 0,
+        "visitas": 0,
+        "inscritos": 0
+      },
+      "ERMITA": {
+        "leads": 0,
+        "llamadas": 0,
+        "citas": 0,
+        "visitas": 0,
+        "inscritos": 0
+      }
+    },
+    "2026-12-25": {
+      "LINDAVISTA": {
+        "leads": 0,
+        "llamadas": 0,
+        "citas": 0,
+        "visitas": 0,
+        "inscritos": 0
+      },
+      "IZTACALCO": {
+        "leads": 0,
+        "llamadas": 0,
+        "citas": 0,
+        "visitas": 0,
+        "inscritos": 0
+      },
+      "ERMITA": {
+        "leads": 0,
+        "llamadas": 0,
+        "citas": 0,
+        "visitas": 0,
+        "inscritos": 0
+      }
+    },
+    "2026-12-26": {
+      "LINDAVISTA": {
+        "leads": 0,
+        "llamadas": 0,
+        "citas": 0,
+        "visitas": 0,
+        "inscritos": 0
+      },
+      "IZTACALCO": {
+        "leads": 0,
+        "llamadas": 0,
+        "citas": 0,
+        "visitas": 0,
+        "inscritos": 0
+      },
+      "ERMITA": {
+        "leads": 0,
+        "llamadas": 0,
+        "citas": 0,
+        "visitas": 0,
+        "inscritos": 0
+      }
+    },
+    "2026-12-27": {
+      "LINDAVISTA": {
+        "leads": 0,
+        "llamadas": 0,
+        "citas": 0,
+        "visitas": 0,
+        "inscritos": 0
+      },
+      "IZTACALCO": {
+        "leads": 0,
+        "llamadas": 0,
+        "citas": 0,
+        "visitas": 0,
+        "inscritos": 0
+      },
+      "ERMITA": {
+        "leads": 0,
+        "llamadas": 0,
+        "citas": 0,
+        "visitas": 0,
+        "inscritos": 0
+      }
+    },
+    "2026-12-28": {
+      "LINDAVISTA": {
+        "leads": 0,
+        "llamadas": 0,
+        "citas": 0,
+        "visitas": 0,
+        "inscritos": 0
+      },
+      "IZTACALCO": {
+        "leads": 0,
+        "llamadas": 0,
+        "citas": 0,
+        "visitas": 0,
+        "inscritos": 0
+      },
+      "ERMITA": {
+        "leads": 0,
+        "llamadas": 0,
+        "citas": 0,
+        "visitas": 0,
+        "inscritos": 0
+      }
+    },
+    "2026-12-29": {
+      "LINDAVISTA": {
+        "leads": 0,
+        "llamadas": 0,
+        "citas": 0,
+        "visitas": 0,
+        "inscritos": 0
+      },
+      "IZTACALCO": {
+        "leads": 0,
+        "llamadas": 0,
+        "citas": 0,
+        "visitas": 0,
+        "inscritos": 0
+      },
+      "ERMITA": {
+        "leads": 0,
+        "llamadas": 0,
+        "citas": 0,
+        "visitas": 0,
+        "inscritos": 0
+      }
+    },
+    "2026-12-31": {
+      "LINDAVISTA": {
+        "leads": 0,
+        "llamadas": 0,
+        "citas": 0,
+        "visitas": 0,
+        "inscritos": 0
+      },
+      "IZTACALCO": {
+        "leads": 0,
+        "llamadas": 0,
+        "citas": 0,
+        "visitas": 0,
+        "inscritos": 0
+      },
+      "ERMITA": {
+        "leads": 0,
+        "llamadas": 0,
+        "citas": 0,
+        "visitas": 0,
+        "inscritos": 0
+      }
+    }
+  },
+  "fechas_mes_plantilla": 4,
   "agenda": []
 }

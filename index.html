@@ -2779,15 +2779,22 @@ function renderSemaforo() {
   const diasMes = D.mes_id ? new Date(+D.mes_id.slice(0,4), +D.mes_id.slice(5,7), 0).getDate() : 30;
   const diasTrans = mesEnCurso() ? new Date().getDate() : diasMes;
   const conDato = (k.asistieron||0) + (k.no_asistieron||0), citasAg = k.citas_agendadas || 0;
-  const diasReg = Object.keys(D.diario_suc || {}).length;
+  // Días ya transcurridos que tienen algo capturado (el Excel trae bloques vacíos para los días que faltan).
+  const diasReg = Object.entries(D.diario_suc || {}).filter(([f, v]) =>
+    +f.slice(8, 10) <= diasTrans && Object.values(v || {}).some(s => (s.leads || 0) + (s.llamadas || 0) + (s.citas || 0) > 0)).length;
+  const mesPlantilla = D.fechas_mes_plantilla;
   const leadsCCtot = Object.values(leadsCC()).reduce((a, v) => a + v, 0);
   const items = [
     { t:'Asistencia marcada', v: citasAg ? conDato / citasAg * 100 : null, ok:90, ojo:60,
       det:`${conDato} de ${citasAg} citas de la Hoja Agenda tienen SÍ o NO.`,
       acc:'Marcar SÍ o NO en la columna ASIS el mismo día de la cita.' },
-    { t:'Días con fecha válida', v: diasTrans ? Math.min(100, diasReg / diasTrans * 100) : null, ok:90, ojo:60,
-      det:`${diasReg} de ${diasTrans} días del seguimiento diario se pueden leer.`,
-      acc:'Escribir la fecha completa (dd/mm/aaaa) en cada renglón del seguimiento.' },
+    { t:'Días con fecha válida', v: diasTrans ? Math.min(mesPlantilla ? 70 : 100, diasReg / diasTrans * 100) : null, ok:90, ojo:60,
+      det: mesPlantilla
+        ? `${diasReg} de ${diasTrans} días capturados, pero las fechas del Excel dicen el mes ${mesPlantilla}; el tablero las leyó como este mes.`
+        : `${diasReg} de ${diasTrans} días del seguimiento diario se pueden leer.`,
+      acc: mesPlantilla
+        ? `Cambiar el mes en las fechas de la pestaña (dice /${mesPlantilla}/ y debe decir /${+(D.mes_id || '').slice(5, 7)}/).`
+        : 'Escribir la fecha completa (dd/mm/aaaa) en cada renglón del seguimiento.' },
     { t:'Leads de Meta registrados', v: k.leads_meta ? Math.min(100, leadsCCtot / k.leads_meta * 100) : null, ok:90, ojo:70,
       det:`${$n(leadsCCtot)} registrados en el Call Center de ${$n(k.leads_meta||0)} conversaciones de Meta.`,
       acc:'Registrar cada conversación de WhatsApp, aunque no conteste.' },

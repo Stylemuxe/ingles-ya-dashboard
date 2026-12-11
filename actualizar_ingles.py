@@ -310,10 +310,36 @@ def fetch_anuncios():
     return out
 
 # ─── SEGUIMIENTO ─────────────────────────────────────────────────────────────
+def corregir_mes_de_plantilla(rows):
+    """Si TODOS los encabezados de día traen el mismo mes equivocado, los lee como días del mes que se
+    procesa. Pasa cuando la pestaña del mes se copia de la plantilla y no le cambian el mes: noviembre y
+    diciembre de 2026 venían con '1/4/2026, 2/4/2026…' (abril). Sin esto el tablero caía al ACUMULADO
+    MENSUAL del Excel, cuyas fórmulas dejan días fuera (dic 2026: 40 citas, 2 visitas y 1 inscrito
+    contra 45, 4 y 3 de la suma real). Solo corrige si los días van en orden creciente y sin repetirse.
+    Devuelve el mes que traía la plantilla, o None si no tocó nada."""
+    anio, mes = (int(x) for x in MES_ACTUAL.split('-'))
+    patron = re.compile(r'^\s*(\d{1,2})[/-](\d{1,2})[/-](\d{2,4})\s*$')
+    encabezados = []
+    for i, row in enumerate(rows):
+        if len(row) > 2 and 'LEADS' in row[2].upper():
+            j = 1 if row[1].strip() else 0
+            encabezados.append((i, j, patron.match(row[j])))
+    if len(encabezados) < 5 or any(m is None for _, _, m in encabezados):
+        return None
+    meses = {int(m.group(2)) for _, _, m in encabezados}
+    dias = [int(m.group(1)) for _, _, m in encabezados]
+    if len(meses) != 1 or mes in meses or dias != sorted(dias) or len(set(dias)) != len(dias):
+        return None
+    for i, j, m in encabezados:
+        rows[i][j] = f'{int(m.group(1))}/{mes}/{anio}'
+    return meses.pop()
+
+
 def parse_seguimiento(text):
     """Suma los bloques diarios. Además regresa cuántos encabezados de día hay y cuáles traen una fecha
     ilegible o de otro mes ('raros'): si no hay ninguno raro, la suma de los días está completa."""
     rows    = list(csv.reader(io.StringIO(text)))
+    mes_corregido = corregir_mes_de_plantilla(rows)
     totales = {s: dict(leads=0, llamadas=0, no_contesta=0, citas=0, visitas=0, inscritos=0)
                for s in SUCURSALES}
     diario  = {}
@@ -377,7 +403,7 @@ def parse_seguimiento(text):
                      ('visitas', visitas), ('inscritos', inscritos)):
             dia[k] += v
 
-    return totales, diario, dict(encabezados=encabezados, raros=raros)
+    return totales, diario, dict(encabezados=encabezados, raros=raros, mes_corregido=mes_corregido)
 
 def parse_seguimiento_mensual(text):
     """Lee el bloque 'ACUMULADO MENSUAL' (columna 'M', a la derecha del sheet)
@@ -672,9 +698,14 @@ def main():
             print('    AVISO: no hay JSON previo del mes, datos Meta quedan vacíos')
 
     print('[4] Google Sheets — seguimiento diario...')
+    mes_plantilla = None   # mes equivocado que traían las fechas del Excel, si se corrigió al leerlas
     csv_seg = fetch_csv_sheet(SHEET_SEG_ID, SHEET_SEG_GID) if SHEET_SEG_GID else None
     if csv_seg:
         totales_diario, diario_suc, info_dias = parse_seguimiento(csv_seg)
+        mes_plantilla = info_dias.get('mes_corregido')
+        if mes_plantilla:
+            print(f"    AVISO: las fechas de los días venían con el mes {info_dias['mes_corregido']} (plantilla sin "
+                  f"actualizar); se leen como {MES_ACTUAL}. Conviene corregirlas en el Excel.")
         totales_mensual = parse_seguimiento_mensual(csv_seg)
         hay_mensual = any(v['leads'] for v in totales_mensual.values())
         # Si todas las fechas de los días se leyeron bien, manda la suma de los días: el 18 nov 2026 el
@@ -846,6 +877,7 @@ def main():
         'metas_leads':        metas_leads,
         'meta_inscritos_mkt': META_INSCRITOS_MKT,
         'diario_suc':  diario_suc,
+        'fechas_mes_plantilla': mes_plantilla,
         'agenda':      agenda,
     }
 
