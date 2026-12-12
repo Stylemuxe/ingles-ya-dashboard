@@ -1,14 +1,14 @@
 const DATA_INGLES = {
-  "actualizado": "11/12/2026 22:44",
-  "meta_actualizado": "11/12/2026 22:44",
+  "actualizado": "12/12/2026 17:29",
+  "meta_actualizado": "12/12/2026 17:29",
   "meta_ok": true,
   "mes": "Diciembre 2026",
   "mes_id": "2026-12",
   "kpis": {
-    "leads_meta": 312,
-    "gasto": 16894.59,
-    "cpl": 54.15,
-    "citas": 46,
+    "leads_meta": 334,
+    "gasto": 17825.81,
+    "cpl": 53.37,
+    "citas": 48,
     "visitas": 5,
     "inscritos": 4,
     "citas_agendadas": 0,
@@ -23,13 +23,13 @@ const DATA_INGLES = {
   },
   "financiero": {
     "ingresos": 0.0,
-    "utilidad": -16894.59,
+    "utilidad": -17825.81,
     "ticket_promedio": 0.0,
     "gastos": {
-      "meta_ads": 16894.59,
+      "meta_ads": 17825.81,
       "fabian": 0.0,
       "yolanda": 0.0,
-      "total": 16894.59
+      "total": 17825.81
     }
   },
   "campanas": [
@@ -39,11 +39,11 @@ const DATA_INGLES = {
       "status": "ACTIVE",
       "effective_status": "ACTIVE",
       "presupuesto_dia": 0.0,
-      "gasto": 1302.3,
-      "impresiones": 7567,
-      "alcance": 5132,
+      "gasto": 1333.31,
+      "impresiones": 7736,
+      "alcance": 5214,
       "leads": 17,
-      "cpl": 76.61
+      "cpl": 78.43
     },
     {
       "id": "52540651618162",
@@ -51,9 +51,9 @@ const DATA_INGLES = {
       "status": "ACTIVE",
       "effective_status": "ACTIVE",
       "presupuesto_dia": 0.0,
-      "gasto": 548.33,
-      "impresiones": 12402,
-      "alcance": 4792,
+      "gasto": 579.24,
+      "impresiones": 13021,
+      "alcance": 4931,
       "leads": 0,
       "cpl": 0
     },
@@ -63,11 +63,11 @@ const DATA_INGLES = {
       "status": "ACTIVE",
       "effective_status": "ACTIVE",
       "presupuesto_dia": 0.0,
-      "gasto": 977.97,
-      "impresiones": 6539,
-      "alcance": 4734,
+      "gasto": 1014.47,
+      "impresiones": 6780,
+      "alcance": 4846,
       "leads": 15,
-      "cpl": 65.2
+      "cpl": 67.63
     },
     {
       "id": "52540651597362",
@@ -99,11 +99,11 @@ const DATA_INGLES = {
       "status": "ACTIVE",
       "effective_status": "ACTIVE",
       "presupuesto_dia": 1297.28,
-      "gasto": 14065.99,
-      "impresiones": 185065,
-      "alcance": 107789,
-      "leads": 280,
-      "cpl": 50.24
+      "gasto": 14898.79,
+      "impresiones": 193451,
+      "alcance": 111573,
+      "leads": 302,
+      "cpl": 49.33
     },
     {
       "id": "52515312914962",
@@ -269,9 +269,9 @@ const DATA_INGLES = {
       "effective_status": "ACTIVE",
       "campaign_id": "52541575028562",
       "presupuesto_dia": 75.0,
-      "gasto": 714.23,
+      "gasto": 745.24,
       "leads": 12,
-      "cpl": 59.52
+      "cpl": 62.1
     },
     {
       "nombre": "[12-11-2026] [Videos de venta] [Mensajes WhatsApp] [CDMX 3 sedes] [7 días atribución]",
@@ -279,9 +279,9 @@ const DATA_INGLES = {
       "effective_status": "ACTIVE",
       "campaign_id": "52522031966962",
       "presupuesto_dia": 0.0,
-      "gasto": 13717.18,
-      "leads": 273,
-      "cpl": 50.25
+      "gasto": 14529.04,
+      "leads": 294,
+      "cpl": 49.42
     },
     {
       "nombre": "[06-11-2026] [Segunda vida · ganadores históricos] [Mensajes WhatsApp] [CDMX 3 sedes] [7 días atribución]",
@@ -309,7 +309,7 @@ const DATA_INGLES = {
       "effective_status": "ACTIVE",
       "campaign_id": "52540651618162",
       "presupuesto_dia": 51.2,
-      "gasto": 548.33,
+      "gasto": 579.24,
       "leads": 0,
       "cpl": 0
     },
@@ -319,9 +319,9 @@ const DATA_INGLES = {
       "effective_status": "ACTIVE",
       "campaign_id": "52540651607562",
       "presupuesto_dia": 81.46,
-      "gasto": 977.82,
+      "gasto": 1014.47,
       "leads": 15,
-      "cpl": 65.19
+      "cpl": 67.63
     },
     {
       "nombre": "[29-10-2026] [Interacción con la Publicación] [Abierto Ubicaciones] [CDMX 3 sedes] [7 días atribución]",
@@ -379,9 +379,9 @@ const DATA_INGLES = {
       "effective_status": "ACTIVE",
       "campaign_id": "52522031966962",
       "presupuesto_dia": 0.0,
-      "gasto": 348.81,
-      "leads": 7,
-      "cpl": 49.83
+      "gasto": 369.75,
+      "leads": 8,
+      "cpl": 46.22
     },
     {
       "nombre": "Publicación: \"¿Saber gramática no te da fluidez? 🥶 Recuerda:...\"",
@@ -522,11 +522,11 @@ const DATA_INGLES = {
       "conjunto": "[12-11-2026] [Videos de venta] [Mensajes WhatsApp] [CDMX 3 sedes] [7 días atribución]",
       "estado": "ACTIVE",
       "miniatura": "miniaturas/52544119247162.jpg",
-      "gasto": 13669.49,
-      "leads": 272,
-      "cpl": 50.26,
+      "gasto": 14481.22,
+      "leads": 293,
+      "cpl": 49.42,
       "ctr": 0.99,
-      "impresiones": 182473
+      "impresiones": 190697
     },
     {
       "id": "52541359983762",
@@ -535,11 +535,11 @@ const DATA_INGLES = {
       "conjunto": "[03-11-2026] [Objeciones y testimonios] [Mensajes WhatsApp] [Público Personalizado] [CDMX 3 sedes] [7 días atribución]",
       "estado": "ACTIVE",
       "miniatura": "miniaturas/52541359983762.jpg",
-      "gasto": 740.81,
+      "gasto": 770.9,
       "leads": 12,
-      "cpl": 61.73,
-      "ctr": 2.63,
-      "impresiones": 4981
+      "cpl": 64.24,
+      "ctr": 2.61,
+      "impresiones": 5166
     },
     {
       "id": "52548426298762",
@@ -548,11 +548,11 @@ const DATA_INGLES = {
       "conjunto": "[02-12-2026] [Fase 3 Rescate] [Mensajes WhatsApp] [CDMX 3 sedes] [7 días atribución]",
       "estado": "ACTIVE",
       "miniatura": "miniaturas/52548426298762.jpg",
-      "gasto": 419.28,
+      "gasto": 431.51,
       "leads": 9,
-      "cpl": 46.59,
-      "ctr": 2.83,
-      "impresiones": 1730
+      "cpl": 47.95,
+      "ctr": 2.75,
+      "impresiones": 1781
     },
     {
       "id": "52533464338562",
@@ -561,11 +561,11 @@ const DATA_INGLES = {
       "conjunto": "[04-08-2026] [General 3 sedes] [Mensajes WhatsApp] [CDMX 3 sedes] [7 días atribución]",
       "estado": "ACTIVE",
       "miniatura": "miniaturas/52533464338562.jpg",
-      "gasto": 319.03,
-      "leads": 7,
-      "cpl": 45.58,
-      "ctr": 1.62,
-      "impresiones": 2043
+      "gasto": 339.76,
+      "leads": 8,
+      "cpl": 42.47,
+      "ctr": 1.68,
+      "impresiones": 2200
     },
     {
       "id": "52545855450762",
@@ -587,11 +587,11 @@ const DATA_INGLES = {
       "conjunto": "[02-12-2026] [Fase 3 Rescate] [Mensajes WhatsApp] [CDMX 3 sedes] [7 días atribución]",
       "estado": "ACTIVE",
       "miniatura": "miniaturas/52548426303362.jpg",
-      "gasto": 146.06,
+      "gasto": 161.67,
       "leads": 3,
-      "cpl": 48.69,
-      "ctr": 2.82,
-      "impresiones": 852
+      "cpl": 53.89,
+      "ctr": 2.55,
+      "impresiones": 942
     },
     {
       "id": "52544119277562",
@@ -600,11 +600,11 @@ const DATA_INGLES = {
       "conjunto": "[03-11-2026] [Objeciones y testimonios] [Mensajes WhatsApp] [Público Personalizado] [CDMX 3 sedes] [7 días atribución]",
       "estado": "ACTIVE",
       "miniatura": "miniaturas/52544119277562.jpg",
-      "gasto": 86.67,
+      "gasto": 88.37,
       "leads": 2,
-      "cpl": 43.34,
-      "ctr": 0.99,
-      "impresiones": 605
+      "cpl": 44.19,
+      "ctr": 0.97,
+      "impresiones": 616
     },
     {
       "id": "52544119237762",
@@ -613,11 +613,11 @@ const DATA_INGLES = {
       "conjunto": "[12-11-2026] [Videos de venta] [Mensajes WhatsApp] [CDMX 3 sedes] [7 días atribución]",
       "estado": "ACTIVE",
       "miniatura": "miniaturas/52544119237762.jpg",
-      "gasto": 34.0,
+      "gasto": 34.13,
       "leads": 1,
-      "cpl": 34.0,
-      "ctr": 2.82,
-      "impresiones": 213
+      "cpl": 34.13,
+      "ctr": 2.78,
+      "impresiones": 216
     },
     {
       "id": "52541359985962",
@@ -626,11 +626,11 @@ const DATA_INGLES = {
       "conjunto": "[03-11-2026] [Objeciones y testimonios] [Mensajes WhatsApp] [Público Personalizado] [CDMX 3 sedes] [7 días atribución]",
       "estado": "ACTIVE",
       "miniatura": "miniaturas/52541359985962.jpg",
-      "gasto": 68.65,
+      "gasto": 68.67,
       "leads": 1,
-      "cpl": 68.65,
-      "ctr": 2.52,
-      "impresiones": 318
+      "cpl": 68.67,
+      "ctr": 2.51,
+      "impresiones": 319
     },
     {
       "id": "52544119257962",
@@ -717,24 +717,11 @@ const DATA_INGLES = {
       "conjunto": "[02-12-2026] [Fase 3 Rescate] [Mensajes WhatsApp] [CDMX 3 sedes] [7 días atribución]",
       "estado": "ACTIVE",
       "miniatura": "miniaturas/52548426299162.jpg",
-      "gasto": 8.67,
+      "gasto": 9.01,
       "leads": 0,
       "cpl": 0,
       "ctr": 0.0,
-      "impresiones": 43
-    },
-    {
-      "id": "52541360064362",
-      "nombre": "REC 4 ThruPlay",
-      "campana": "🔵 [IY] [FASE RECONOCIMIENTO] [INTERACCIÓN] [P.FRÍO] [ABO] [FABIÁN]",
-      "conjunto": "[03-11-2026] [Reproducciones de video Thruplay] [Abierto Ubicaciones] [CDMX 3 sedes] [7 días atribución]",
-      "estado": "ACTIVE",
-      "miniatura": "miniaturas/52541360064362.jpg",
-      "gasto": 14.04,
-      "leads": 0,
-      "cpl": 0,
-      "ctr": 0.33,
-      "impresiones": 304
+      "impresiones": 47
     },
     {
       "id": "52541360012162",
@@ -743,11 +730,24 @@ const DATA_INGLES = {
       "conjunto": "[03-11-2026] [Objeciones y testimonios] [Mensajes WhatsApp] [Público Personalizado] [CDMX 3 sedes] [7 días atribución]",
       "estado": "ACTIVE",
       "miniatura": "miniaturas/52541360012162.jpg",
-      "gasto": 20.03,
+      "gasto": 22.17,
       "leads": 0,
       "cpl": 0,
-      "ctr": 0.66,
-      "impresiones": 151
+      "ctr": 0.59,
+      "impresiones": 169
+    },
+    {
+      "id": "52541360064362",
+      "nombre": "REC 4 ThruPlay",
+      "campana": "🔵 [IY] [FASE RECONOCIMIENTO] [INTERACCIÓN] [P.FRÍO] [ABO] [FABIÁN]",
+      "conjunto": "[03-11-2026] [Reproducciones de video Thruplay] [Abierto Ubicaciones] [CDMX 3 sedes] [7 días atribución]",
+      "estado": "ACTIVE",
+      "miniatura": "miniaturas/52541360064362.jpg",
+      "gasto": 24.6,
+      "leads": 0,
+      "cpl": 0,
+      "ctr": 0.2,
+      "impresiones": 501
     },
     {
       "id": "52541360003362",
@@ -756,11 +756,11 @@ const DATA_INGLES = {
       "conjunto": "[03-11-2026] [Objeciones y testimonios] [Mensajes WhatsApp] [Público Personalizado] [CDMX 3 sedes] [7 días atribución]",
       "estado": "ACTIVE",
       "miniatura": "miniaturas/52541360003362.jpg",
-      "gasto": 25.02,
+      "gasto": 25.29,
       "leads": 0,
       "cpl": 0,
       "ctr": 0.0,
-      "impresiones": 150
+      "impresiones": 154
     },
     {
       "id": "52522031970162",
@@ -769,11 +769,11 @@ const DATA_INGLES = {
       "conjunto": "[04-08-2026] [General 3 sedes] [Mensajes WhatsApp] [CDMX 3 sedes] [7 días atribución]",
       "estado": "ACTIVE",
       "miniatura": "miniaturas/52522031970162.jpg",
-      "gasto": 29.78,
+      "gasto": 29.99,
       "leads": 0,
       "cpl": 0,
-      "ctr": 3.33,
-      "impresiones": 210
+      "ctr": 3.3,
+      "impresiones": 212
     },
     {
       "id": "52545855443562",
@@ -789,30 +789,30 @@ const DATA_INGLES = {
       "impresiones": 315
     },
     {
-      "id": "52541360006962",
-      "nombre": "RMK 1",
-      "campana": "🟣 [IY] [NUEVA] [FASE DE REMARKETING] [MENSAJES] [PB-PERSONALIZADO] [ABO] [FABIÁN]",
-      "conjunto": "[03-11-2026] [Objeciones y testimonios] [Mensajes WhatsApp] [Público Personalizado] [CDMX 3 sedes] [7 días atribución]",
-      "estado": "ACTIVE",
-      "miniatura": "miniaturas/52541360006962.jpg",
-      "gasto": 35.05,
-      "leads": 0,
-      "cpl": 0,
-      "ctr": 0.92,
-      "impresiones": 326
-    },
-    {
       "id": "52541360038362",
       "nombre": "REC 1 ThruPlay",
       "campana": "🔵 [IY] [FASE RECONOCIMIENTO] [INTERACCIÓN] [P.FRÍO] [ABO] [FABIÁN]",
       "conjunto": "[03-11-2026] [Reproducciones de video Thruplay] [Abierto Ubicaciones] [CDMX 3 sedes] [7 días atribución]",
       "estado": "ACTIVE",
       "miniatura": "miniaturas/52541360038362.jpg",
-      "gasto": 35.58,
+      "gasto": 37.16,
       "leads": 0,
       "cpl": 0,
-      "ctr": 1.52,
-      "impresiones": 1576
+      "ctr": 1.48,
+      "impresiones": 1624
+    },
+    {
+      "id": "52541360006962",
+      "nombre": "RMK 1",
+      "campana": "🟣 [IY] [NUEVA] [FASE DE REMARKETING] [MENSAJES] [PB-PERSONALIZADO] [ABO] [FABIÁN]",
+      "conjunto": "[03-11-2026] [Objeciones y testimonios] [Mensajes WhatsApp] [Público Personalizado] [CDMX 3 sedes] [7 días atribución]",
+      "estado": "ACTIVE",
+      "miniatura": "miniaturas/52541360006962.jpg",
+      "gasto": 37.33,
+      "leads": 0,
+      "cpl": 0,
+      "ctr": 1.72,
+      "impresiones": 348
     },
     {
       "id": "52548426294962",
@@ -821,11 +821,11 @@ const DATA_INGLES = {
       "conjunto": "[02-12-2026] [Fase 3 Rescate] [Mensajes WhatsApp] [CDMX 3 sedes] [7 días atribución]",
       "estado": "ACTIVE",
       "miniatura": "miniaturas/52548426294962.jpg",
-      "gasto": 54.31,
+      "gasto": 54.68,
       "leads": 0,
       "cpl": 0,
-      "ctr": 1.52,
-      "impresiones": 394
+      "ctr": 1.51,
+      "impresiones": 397
     },
     {
       "id": "52541575084962",
@@ -847,11 +847,11 @@ const DATA_INGLES = {
       "conjunto": "[02-12-2026] [Fase 3 Rescate] [Mensajes WhatsApp] [CDMX 3 sedes] [7 días atribución]",
       "estado": "ACTIVE",
       "miniatura": "miniaturas/52548426299762.jpg",
-      "gasto": 85.91,
+      "gasto": 88.37,
       "leads": 0,
       "cpl": 0,
-      "ctr": 0.65,
-      "impresiones": 619
+      "ctr": 0.62,
+      "impresiones": 640
     },
     {
       "id": "52541360024362",
@@ -860,11 +860,11 @@ const DATA_INGLES = {
       "conjunto": "[03-11-2026] [Reproducciones de video Thruplay] [Abierto Ubicaciones] [CDMX 3 sedes] [7 días atribución]",
       "estado": "ACTIVE",
       "miniatura": "miniaturas/52541360024362.jpg",
-      "gasto": 172.26,
+      "gasto": 185.4,
       "leads": 0,
       "cpl": 0,
       "ctr": 0.03,
-      "impresiones": 3642
+      "impresiones": 3909
     },
     {
       "id": "52541360060362",
@@ -873,11 +873,11 @@ const DATA_INGLES = {
       "conjunto": "[03-11-2026] [Reproducciones de video Thruplay] [Abierto Ubicaciones] [CDMX 3 sedes] [7 días atribución]",
       "estado": "ACTIVE",
       "miniatura": "miniaturas/52541360060362.jpg",
-      "gasto": 320.42,
+      "gasto": 326.21,
       "leads": 0,
       "cpl": 0,
       "ctr": 0.04,
-      "impresiones": 6751
+      "impresiones": 6861
     }
   ],
   "diario_meta": {
@@ -919,19 +919,23 @@ const DATA_INGLES = {
     },
     "2026-12-10": {
       "leads": 30,
-      "gasto": 1322.08
+      "gasto": 1322.31
     },
     "2026-12-11": {
-      "leads": 22,
-      "gasto": 1059.97
+      "leads": 26,
+      "gasto": 1197.39
+    },
+    "2026-12-12": {
+      "leads": 18,
+      "gasto": 793.57
     }
   },
   "sucursales": {
     "LINDAVISTA": {
-      "leads": 99,
-      "llamadas": 84,
-      "no_contesta": 15,
-      "citas": 16,
+      "leads": 113,
+      "llamadas": 92,
+      "no_contesta": 21,
+      "citas": 17,
       "visitas": 1,
       "inscritos": 0,
       "citas_agendadas": 0,
@@ -943,10 +947,10 @@ const DATA_INGLES = {
       "conv_asistio_inscrito": 0.0
     },
     "IZTACALCO": {
-      "leads": 85,
-      "llamadas": 63,
-      "no_contesta": 22,
-      "citas": 6,
+      "leads": 98,
+      "llamadas": 70,
+      "no_contesta": 28,
+      "citas": 7,
       "visitas": 0,
       "inscritos": 0,
       "citas_agendadas": 0,
@@ -958,9 +962,9 @@ const DATA_INGLES = {
       "conv_asistio_inscrito": 0.0
     },
     "ERMITA": {
-      "leads": 97,
-      "llamadas": 73,
-      "no_contesta": 24,
+      "leads": 111,
+      "llamadas": 82,
+      "no_contesta": 29,
       "citas": 24,
       "visitas": 4,
       "inscritos": 4,
@@ -1212,22 +1216,22 @@ const DATA_INGLES = {
     },
     "2026-12-11": {
       "LINDAVISTA": {
-        "leads": 0,
-        "llamadas": 0,
-        "citas": 0,
+        "leads": 10,
+        "llamadas": 7,
+        "citas": 1,
         "visitas": 0,
         "inscritos": 0
       },
       "IZTACALCO": {
-        "leads": 0,
-        "llamadas": 0,
+        "leads": 10,
+        "llamadas": 6,
         "citas": 0,
         "visitas": 0,
         "inscritos": 0
       },
       "ERMITA": {
-        "leads": 0,
-        "llamadas": 0,
+        "leads": 10,
+        "llamadas": 7,
         "citas": 1,
         "visitas": 1,
         "inscritos": 1
@@ -1235,22 +1239,22 @@ const DATA_INGLES = {
     },
     "2026-12-12": {
       "LINDAVISTA": {
-        "leads": 0,
-        "llamadas": 0,
+        "leads": 4,
+        "llamadas": 1,
         "citas": 0,
         "visitas": 0,
         "inscritos": 0
       },
       "IZTACALCO": {
-        "leads": 0,
-        "llamadas": 0,
-        "citas": 0,
+        "leads": 3,
+        "llamadas": 1,
+        "citas": 1,
         "visitas": 0,
         "inscritos": 0
       },
       "ERMITA": {
-        "leads": 0,
-        "llamadas": 0,
+        "leads": 4,
+        "llamadas": 2,
         "citas": 0,
         "visitas": 0,
         "inscritos": 0
