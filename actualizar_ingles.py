@@ -159,6 +159,79 @@ def meta_get(endpoint, params):
 def time_range():
     return json.dumps({'since': f'{MES_ACTUAL}-01', 'until': HOY.strftime('%Y-%m-%d')})
 
+# ─── MENSAJES ORGÁNICOS (Messenger e Instagram Direct) ───────────────────────
+# La pauta de Inglés YA manda a WhatsApp, así que las conversaciones que llegan por Messenger o por
+# Instagram Direct son orgánicas. El tablero es PÚBLICO: aquí solo se guardan conteos, nunca nombres,
+# teléfonos ni textos de los mensajes. Pide un token con pages_messaging e instagram_manage_messages
+# (el usuario del sistema de la automatización de posts) en TOKEN_PAGINA_INGLES_YA.
+PAGE_ID = '109298348207188'
+TOKEN_PAGINA = os.environ.get('TOKEN_PAGINA_INGLES_YA', '').strip()
+
+
+class MensajesError(RuntimeError):
+    pass
+
+
+def _graph_paginas(ruta, token, params):
+    """GET a la Graph API con paginación (devuelve un generador de elementos)."""
+    url, p = f'{API_BASE}/{ruta}', dict(params, access_token=token)
+    while url:
+        j = requests.get(url, params=p, timeout=30).json()
+        if 'error' in j:
+            raise MensajesError(f"{j['error'].get('message', '?')} (code {j['error'].get('code', '?')})")
+        yield from j.get('data', [])
+        url, p = j.get('paging', {}).get('next'), None   # la URL «next» ya trae los parámetros
+
+
+def _fecha_mx(iso):
+    return datetime.strptime(iso[:19], '%Y-%m-%dT%H:%M:%S').replace(tzinfo=ZoneInfo('UTC')).astimezone(TZ_MX)
+
+
+def fetch_mensajes_organicos():
+    """Conversaciones de Messenger e Instagram del mes: nuevas por día (la primera la escribió la
+    persona y fue este mes), activas en el mes y cuántas esperan respuesta (el último mensaje es de la
+    persona). Devuelve None si no hay token."""
+    if not TOKEN_PAGINA:
+        return None
+    r = requests.get(f'{API_BASE}/{PAGE_ID}', params={'fields': 'access_token', 'access_token': TOKEN_PAGINA},
+                     timeout=30).json()
+    if 'error' in r or not r.get('access_token'):
+        raise MensajesError(r.get('error', {}).get('message', 'no se obtuvo el token de la página'))
+    token_pagina = r['access_token']
+    anio, mes = map(int, MES_ACTUAL.split('-'))
+    inicio = datetime(anio, mes, 1, tzinfo=TZ_MX)
+    fin = datetime(anio + (mes == 12), mes % 12 + 1, 1, tzinfo=TZ_MX)
+
+    salida = {'ok': True, 'actualizado': datetime.now(TZ_MX).strftime('%d/%m/%Y %H:%M')}
+    for plataforma in ('messenger', 'instagram'):
+        res = dict(nuevas=0, activas=0, sin_responder=0, por_dia={}, historico_vacio=True)
+        campos = 'updated_time,message_count,messages.limit(1){created_time,from}'
+        for conv in _graph_paginas(f'{PAGE_ID}/conversations', token_pagina,
+                                   {'platform': plataforma, 'fields': campos, 'limit': 50}):
+            res['historico_vacio'] = False
+            actualizada = _fecha_mx(conv['updated_time'])
+            if actualizada < inicio:
+                break                       # vienen de la más reciente a la más vieja
+            if actualizada >= fin:
+                continue
+            res['activas'] += 1
+            ultimo = (conv.get('messages', {}).get('data') or [{}])[0]
+            if ultimo.get('from', {}).get('id') not in (None, PAGE_ID):
+                res['sin_responder'] += 1
+            # El primer mensaje de la conversación: los mensajes vienen del más nuevo al más viejo.
+            mensajes = list(_graph_paginas(f"{conv['id']}/messages", token_pagina,
+                                           {'fields': 'created_time,from', 'limit': 100}))
+            if not mensajes:
+                continue
+            primero = mensajes[-1]
+            creada = _fecha_mx(primero['created_time'])
+            if inicio <= creada < fin and primero.get('from', {}).get('id') != PAGE_ID:
+                res['nuevas'] += 1
+                dia = creada.strftime('%Y-%m-%d')
+                res['por_dia'][dia] = res['por_dia'].get(dia, 0) + 1
+        salida[plataforma] = res
+    return salida
+
 def fetch_campanas():
     tr = time_range()
     resp = meta_get(f'{AD_ACCOUNT}/campaigns', {
@@ -697,6 +770,30 @@ def main():
         else:
             print('    AVISO: no hay JSON previo del mes, datos Meta quedan vacíos')
 
+    print('[3c] Mensajes orgánicos (Messenger e Instagram)...')
+    mensajes = None
+    try:
+        mensajes = fetch_mensajes_organicos()
+        if mensajes is None:
+            print('    Sin TOKEN_PAGINA_INGLES_YA: el tablero avisa que falta conectar el token')
+            mensajes = {'ok': False, 'motivo': 'sin_token'}
+        else:
+            for plat in ('messenger', 'instagram'):
+                m = mensajes[plat]
+                print(f"    {plat}: {m['nuevas']} nuevas · {m['activas']} activas · {m['sin_responder']} sin responder"
+                      + (' · (sin conversaciones visibles: ¿acceso a mensajes apagado?)' if m['historico_vacio'] else ''))
+    except (MensajesError, requests.RequestException) as e:
+        print(f'    AVISO: no se pudieron leer los mensajes ({e}); se conservan los de la lectura anterior')
+        prev_path = os.path.join(BASE_DIR, f'data_{MES_ACTUAL}.json')
+        if os.path.exists(prev_path):
+            try:
+                with open(prev_path, encoding='utf-8') as f:
+                    mensajes = json.load(f).get('mensajes')
+                if mensajes:
+                    mensajes['ok'] = False
+            except Exception:
+                mensajes = None
+
     print('[4] Google Sheets — seguimiento diario...')
     mes_plantilla = None   # mes equivocado que traían las fechas del Excel, si se corrigió al leerlas
     csv_seg = fetch_csv_sheet(SHEET_SEG_ID, SHEET_SEG_GID) if SHEET_SEG_GID else None
@@ -878,6 +975,7 @@ def main():
         'meta_inscritos_mkt': META_INSCRITOS_MKT,
         'diario_suc':  diario_suc,
         'fechas_mes_plantilla': mes_plantilla,
+        'mensajes':    mensajes,
         'agenda':      agenda,
     }
 

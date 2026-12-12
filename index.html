@@ -655,6 +655,10 @@ select.filter:focus { outline:none; border-color:var(--cyan); }
 .sema-det { font-size:11.5px; color:var(--muted); line-height:1.5; }
 .sema-acc { font-size:11.5px; margin-top:6px; line-height:1.5; }
 .sema-acc b { color:var(--sm); }
+/* Mensajes orgánicos (Messenger e Instagram) */
+.msg-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(190px,1fr)); gap:12px; padding:18px 22px 20px; }
+.msg-aviso { margin:16px 22px 0; padding:12px 16px; border-radius:12px; background:rgba(var(--fg-rgb),.05); border:1px dashed var(--line); font-size:12px; line-height:1.6; color:var(--muted); }
+.msg-aviso b { color:var(--fg, inherit); }
 
 /* ── RANKING DE ANUNCIOS ── */
 .ads-grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(240px,1fr)); gap:16px; padding:18px 22px 22px; }
@@ -743,6 +747,7 @@ select.filter:focus { outline:none; border-color:var(--cyan); }
   <div class="tab" data-pane="anuncios">🎬 Anuncios</div>
   <div class="tab" data-pane="agenda">Agenda</div>
   <div class="tab" data-pane="diario">Diario</div>
+  <div class="tab" data-pane="mensajes">💬 Mensajes</div>
   <div class="tab" data-pane="presupuesto">Presupuesto</div>
   <div class="tab" data-pane="metas">🎯 Metas</div>
   <div class="tab" data-pane="incidencias">🚩 Incidencias CC</div>
@@ -944,6 +949,19 @@ select.filter:focus { outline:none; border-color:var(--cyan); }
   <div class="card">
     <div class="card-head"><span class="card-title">Leads por Sucursal — Diario</span></div>
     <div class="chart-wrap"><canvas id="chart-suc"></canvas></div>
+  </div>
+</div>
+
+<!-- MENSAJES ORGÁNICOS -->
+<div id="pane-mensajes" class="pane">
+  <div class="card">
+    <div class="card-head"><span class="card-title">💬 Mensajes orgánicos · Messenger e Instagram</span><span class="card-sub" id="msg-sub">—</span></div>
+    <div id="msg-aviso"></div>
+    <div class="msg-grid" id="msg-kpis"></div>
+  </div>
+  <div class="card">
+    <div class="card-head"><span class="card-title">Conversaciones nuevas por día</span><span class="card-sub">Solo las que empezó la persona este mes</span></div>
+    <div class="chart-wrap"><canvas id="chart-msg"></canvas></div>
   </div>
 </div>
 
@@ -1332,6 +1350,7 @@ document.querySelectorAll('.tab').forEach(tab => {
     tab.classList.add('active');
     document.getElementById('pane-'+tab.dataset.pane).classList.add('active');
     if(tab.dataset.pane==='diario')      renderDiario();
+    if(tab.dataset.pane==='mensajes')    renderMensajes();
     if(tab.dataset.pane==='presupuesto') simInit();
     if(tab.dataset.pane==='incidencias') incCargar();
     if(tab.dataset.pane==='metas')       renderMetas();
@@ -1880,6 +1899,14 @@ function renderKpis() {
     { icon:'🎟️', lbl:'Ticket Prom.', val:(k.ticket_promedio||0), m:true, color:'var(--a5)', glow:'', ringPct: pctN(k.ticket_promedio, 3500), sub:`Ingresos: ${$m(k.ingresos||0)}`, tip:'Monto promedio que paga cada alumno inscrito (Ingresos del mes ÷ Inscritos). Viene de la columna PAGO POR ALUMNO que Vic captura en el sheet de seguimiento.' },
   ];
 
+  if (D.mensajes && D.mensajes.messenger) {
+    const ms = D.mensajes.messenger || {}, ig = D.mensajes.instagram || {};
+    const nuevas = (ms.nuevas || 0) + (ig.nuevas || 0);
+    cards.splice(1, 0, { icon:'📨', lbl:'Mensajes orgánicos', val:nuevas, m:false, color:'var(--a5)', glow:'',
+      ringPct: pctN(nuevas, nuevas + (k.leads_meta || 0)),
+      sub:`Messenger ${ms.nuevas || 0} · Instagram ${ig.historico_vacio ? '—' : (ig.nuevas || 0)}`,
+      tip:'Conversaciones nuevas que llegaron por Messenger e Instagram Direct sin anuncio (la pauta de Inglés YA va a WhatsApp). Ver pestaña 💬 Mensajes.' });
+  }
   document.getElementById('kpis').innerHTML = cards.map((c,i)=>`
     <div class="kpi-card" style="--kc:${c.color};--kc-glow:${c.glow}">
       <div class="ring-wrap">
@@ -2565,6 +2592,63 @@ function renderDiario() {
   });
 }
 
+// ── MENSAJES ORGÁNICOS (Messenger e Instagram Direct) ──
+// Solo conteos: el tablero es público, nunca se muestran nombres ni textos.
+let chartMsg = null;
+function renderMensajes() {
+  const M = D.mensajes, k = D.kpis || {};
+  const aviso = document.getElementById('msg-aviso'), box = document.getElementById('msg-kpis');
+  if (!aviso || !box) return;
+  if (!M || M.motivo === 'sin_token') {
+    document.getElementById('msg-sub').textContent = 'Sin datos todavía';
+    aviso.innerHTML = M && M.motivo === 'sin_token'
+      ? '<div class="msg-aviso">Falta conectar el token de la página de Facebook en GitHub (secreto <b>TOKEN_PAGINA_INGLES_YA</b>). En cuanto esté, esta sección se llena sola en la siguiente actualización.</div>'
+      : '<div class="msg-aviso">Este mes todavía no tiene lectura de mensajes. Se llena sola en la siguiente actualización del tablero (cada 4 horas).</div>';
+    box.innerHTML = '';
+    if (chartMsg) { chartMsg.destroy(); chartMsg = null; }
+    return;
+  }
+  const ms = M.messenger || {}, ig = M.instagram || {};
+  const nuevas = (ms.nuevas || 0) + (ig.nuevas || 0), sinResp = (ms.sin_responder || 0) + (ig.sin_responder || 0);
+  const pctOrg = (nuevas + (k.leads_meta || 0)) ? nuevas / (nuevas + (k.leads_meta || 0)) * 100 : 0;
+  document.getElementById('msg-sub').textContent = `Actualizado ${M.actualizado || '—'}${M.ok === false ? ' · última lectura buena' : ''}`;
+  const avisos = ['La pauta de Inglés YA llega por <b>WhatsApp</b>, así que lo que entra por Messenger e Instagram Direct es <b>orgánico</b>.'];
+  if (ig.historico_vacio) avisos.push('<b>Instagram no está compartiendo sus mensajes.</b> Para verlos aquí: en la app de Instagram de @inglesya.mx → Configuración → Mensajes y respuestas a historias → Controles de mensajes → <b>Permitir acceso a los mensajes</b> (Herramientas conectadas).');
+  aviso.innerHTML = avisos.map(a => `<div class="msg-aviso">${a}</div>`).join('');
+  const items = [
+    { t:'Conversaciones nuevas', v:nuevas, c:'var(--a1)', det:`Personas que escribieron por primera vez este mes.` },
+    { t:'Messenger', v:ms.nuevas || 0, c:'var(--a3)', det:`${ms.activas || 0} conversaciones activas en el mes.` },
+    { t:'Instagram Direct', v:ig.historico_vacio ? '—' : (ig.nuevas || 0), c:'var(--a4)', det: ig.historico_vacio ? 'Falta activar el acceso a los mensajes.' : `${ig.activas || 0} conversaciones activas en el mes.` },
+    { t:'Esperando respuesta', v:sinResp, c: sinResp ? 'var(--a2)' : 'var(--green)', det: sinResp ? 'Conversaciones donde el último mensaje es de la persona. Contestar hoy.' : 'Todas las conversaciones tienen respuesta.' },
+    { t:'Orgánico vs pauta', v:`${pctOrg.toFixed(1)}%`, c:'var(--a5)', det:`${nuevas} ${nuevas === 1 ? 'conversación orgánica' : 'conversaciones orgánicas'} frente a ${$n(k.leads_meta || 0)} leads de los anuncios.` },
+  ];
+  box.innerHTML = items.map(i => `
+    <div class="sema-item" style="--sm:${i.c}">
+      <div class="sema-top"><span class="sema-t"><span class="sema-luz"></span>${i.t}</span></div>
+      <div class="sema-v">${typeof i.v === 'number' ? $n(i.v) : i.v}</div>
+      <div class="sema-det">${i.det}</div>
+    </div>`).join('');
+
+  const diasMes = D.mes_id ? new Date(+D.mes_id.slice(0,4), +D.mes_id.slice(5,7), 0).getDate() : 30;
+  const hasta = mesEnCurso() ? new Date().getDate() : diasMes;
+  const fechas = Array.from({ length: hasta }, (_, i) => `${D.mes_id}-${String(i + 1).padStart(2, '0')}`);
+  const TC = cssVar('--dim'), GC = isLight() ? 'rgba(12,37,73,.08)' : 'rgba(255,255,255,.06)';
+  const font = { size:11, family:'Poppins,sans-serif' };
+  const cMs = cssVar('--a1'), cIg = cssVar('--a2');
+  if (chartMsg) chartMsg.destroy();
+  chartMsg = new Chart(document.getElementById('chart-msg').getContext('2d'), {
+    type:'bar',
+    data:{ labels:fechas.map(f => f.slice(5)), datasets:[
+      { label:'Messenger', data:fechas.map(f => (ms.por_dia || {})[f] || 0), backgroundColor:hexToRgba(cMs,.55), borderColor:cMs, borderWidth:1.5, borderRadius:5, stack:'m' },
+      { label:'Instagram', data:fechas.map(f => (ig.por_dia || {})[f] || 0), backgroundColor:hexToRgba(cIg,.55), borderColor:cIg, borderWidth:1.5, borderRadius:5, stack:'m' },
+    ]},
+    options:{ responsive:true, maintainAspectRatio:false,
+      plugins:{ legend:{ labels:{ color:TC, font } }, tooltip:{ mode:'index', intersect:false } },
+      scales:{ x:{ stacked:true, ticks:{ color:TC, font }, grid:{ color:GC } },
+               y:{ stacked:true, beginAtZero:true, ticks:{ color:TC, font, precision:0 }, grid:{ color:GC } } } }
+  });
+}
+
 // ── Agenda Mini (resumen) ──
 function renderAgendaMini() {
   const agenda = D.agenda || [];
@@ -2637,6 +2721,7 @@ function renderAll() {
     renderComparativo, renderSemaforo, renderAnuncios];
   const pane = document.querySelector('.tab.active')?.dataset.pane;
   if (pane === 'diario') secciones.push(renderDiario);
+  if (pane === 'mensajes') secciones.push(renderMensajes);
   if (pane === 'metas')  secciones.push(renderMetas);
   secciones.forEach(fn => {
     try { Promise.resolve(fn()).catch(e => console.warn('No se pudo pintar', fn.name, e)); }
