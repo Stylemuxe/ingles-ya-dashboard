@@ -1,3 +1,9 @@
 {
-  "_nota": "Override temporal por fechas mal formateadas en Sheet. Agregar bloque del mes si se necesita. Formato: { 'YYYY-MM': { 'SUCURSAL': { leads, llamadas, no_contesta, citas, visitas, inscritos } } }"
+  "_nota": "Override temporal por fechas mal formateadas en Sheet. Agregar bloque del mes si se necesita. Formato: { 'YYYY-MM': { 'SUCURSAL': { leads, llamadas, no_contesta, citas, visitas, inscritos } } }",
+  "_nota_2026-11": "17 dic 2026: Victor confirmo que noviembre cerro con 26 inscritos (Lindavista 7, Iztacalco 1, Ermita 18), no los 27 que suman los renglones diarios (6, 1, 20). Leads, llamadas, citas y visitas son la suma de los dias, sin cambio. Quitar este bloque si corrigen la captura diaria.",
+  "2026-11": {
+    "LINDAVISTA": {"leads": 242, "llamadas": 169, "no_contesta": 77, "citas": 35, "visitas": 6, "inscritos": 7},
+    "IZTACALCO": {"leads": 206, "llamadas": 139, "no_contesta": 71, "citas": 15, "visitas": 2, "inscritos": 1},
+    "ERMITA": {"leads": 215, "llamadas": 158, "no_contesta": 62, "citas": 34, "visitas": 19, "inscritos": 18}
+  }
 }
