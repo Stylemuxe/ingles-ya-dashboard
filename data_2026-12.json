@@ -1,12 +1,12 @@
 {
-  "actualizado": "02/01/2027 04:57",
-  "meta_actualizado": "02/01/2027 04:57",
+  "actualizado": "02/01/2027 11:40",
+  "meta_actualizado": "02/01/2027 11:40",
   "meta_ok": true,
   "mes": "Diciembre 2026",
   "mes_id": "2026-12",
   "kpis": {
     "leads_meta": 772,
-    "gasto": 44448.36,
+    "gasto": 44448.77,
     "cpl": 57.58,
     "citas": 85,
     "visitas": 10,
@@ -23,13 +23,13 @@
   },
   "financiero": {
     "ingresos": 12125.0,
-    "utilidad": -32323.36,
+    "utilidad": -32323.77,
     "ticket_promedio": 1347.22,
     "gastos": {
-      "meta_ads": 44448.36,
+      "meta_ads": 44448.77,
       "fabian": 0.0,
       "yolanda": 0.0,
-      "total": 44448.36
+      "total": 44448.77
     }
   },
   "campanas": [
@@ -111,8 +111,8 @@
       "status": "ACTIVE",
       "effective_status": "ACTIVE",
       "presupuesto_dia": 999.0,
-      "gasto": 37248.18,
-      "impresiones": 458783,
+      "gasto": 37248.59,
+      "impresiones": 458786,
       "alcance": 195463,
       "leads": 699,
       "cpl": 53.29
@@ -301,7 +301,7 @@
       "effective_status": "ACTIVE",
       "campaign_id": "52522031966962",
       "presupuesto_dia": 0.0,
-      "gasto": 36190.61,
+      "gasto": 36191.02,
       "leads": 675,
       "cpl": 53.62
     },
@@ -544,11 +544,11 @@
       "conjunto": "[12-11-2026] [Videos de venta] [Mensajes WhatsApp] [CDMX 3 sedes] [7 días atribución]",
       "estado": "PAUSED",
       "miniatura": "miniaturas/52544119247162.jpg",
-      "gasto": 35925.79,
+      "gasto": 35926.2,
       "leads": 670,
       "cpl": 53.62,
       "ctr": 1.04,
-      "impresiones": 449054
+      "impresiones": 449057
     },
     {
       "id": "52541359983762",
@@ -1077,7 +1077,7 @@
     },
     "2026-12-31": {
       "leads": 6,
-      "gasto": 947.43
+      "gasto": 947.84
     }
   },
   "sucursales": {
