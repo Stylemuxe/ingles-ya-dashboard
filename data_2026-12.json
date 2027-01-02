@@ -1,13 +1,13 @@
 {
-  "actualizado": "01/01/2027 18:59",
-  "meta_actualizado": "01/01/2027 18:58",
+  "actualizado": "02/01/2027 04:57",
+  "meta_actualizado": "02/01/2027 04:57",
   "meta_ok": true,
   "mes": "Diciembre 2026",
   "mes_id": "2026-12",
   "kpis": {
     "leads_meta": 772,
-    "gasto": 44447.13,
-    "cpl": 57.57,
+    "gasto": 44448.36,
+    "cpl": 57.58,
     "citas": 85,
     "visitas": 10,
     "inscritos": 9,
@@ -23,13 +23,13 @@
   },
   "financiero": {
     "ingresos": 12125.0,
-    "utilidad": -32322.13,
+    "utilidad": -32323.36,
     "ticket_promedio": 1347.22,
     "gastos": {
-      "meta_ads": 44447.13,
+      "meta_ads": 44448.36,
       "fabian": 0.0,
       "yolanda": 0.0,
-      "total": 44447.13
+      "total": 44448.36
     }
   },
   "campanas": [
@@ -111,8 +111,8 @@
       "status": "ACTIVE",
       "effective_status": "ACTIVE",
       "presupuesto_dia": 999.0,
-      "gasto": 37246.95,
-      "impresiones": 458771,
+      "gasto": 37248.18,
+      "impresiones": 458783,
       "alcance": 195463,
       "leads": 699,
       "cpl": 53.29
@@ -301,9 +301,9 @@
       "effective_status": "ACTIVE",
       "campaign_id": "52522031966962",
       "presupuesto_dia": 0.0,
-      "gasto": 36189.38,
+      "gasto": 36190.61,
       "leads": 675,
-      "cpl": 53.61
+      "cpl": 53.62
     },
     {
       "nombre": "[06-11-2026] [Segunda vida · ganadores históricos] [Mensajes WhatsApp] [CDMX 3 sedes] [7 días atribución]",
@@ -544,11 +544,11 @@
       "conjunto": "[12-11-2026] [Videos de venta] [Mensajes WhatsApp] [CDMX 3 sedes] [7 días atribución]",
       "estado": "PAUSED",
       "miniatura": "miniaturas/52544119247162.jpg",
-      "gasto": 35924.56,
+      "gasto": 35925.79,
       "leads": 670,
       "cpl": 53.62,
       "ctr": 1.04,
-      "impresiones": 449042
+      "impresiones": 449054
     },
     {
       "id": "52541359983762",
@@ -1077,7 +1077,7 @@
     },
     "2026-12-31": {
       "leads": 6,
-      "gasto": 946.2
+      "gasto": 947.43
     }
   },
   "sucursales": {
